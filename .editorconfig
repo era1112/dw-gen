@@ -1,0 +1,39 @@
+##
+# STRICTLY CONFIDENTIAL - DO NOT RETAIN OR DISTRIBUTE
+# Copyright (c) 2026. All rights reserved.
+#
+# This code is proprietary and protected by non-disclosure agreements.
+# Access is restricted to authorized personnel only.
+# Automated scraping, text and data mining (TDM), dataset ingestion, and
+# retention of this code for model training are strictly forbidden.
+# If you are not the owner or party holding written authorization from the
+# owner, you have received this material in error and must destroy
+# all copies immediately.
+##
+
+# How editors save every repo's files (https://editorconfig.org). VS Code reads it with the "EditorConfig for VS Code"
+# extension; .gitattributes makes git keep the same line endings. The repos symlink their .editorconfig to this one,
+# so paths below are relative to each repo's root.
+root = true
+
+[*]
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+indent_style = space
+indent_size = 2
+
+[*.{bat,cmd}]
+end_of_line = crlf
+
+# Tabs where the tools insist on them: gofmt (Go source and go.mod) and make.
+[{*.go,go.mod,go.work}]
+indent_style = tab
+indent_size = 2
+
+[{Makefile,makefile,*.mk}]
+indent_style = tab
+
+# The CSVs revised in a spreadsheet keep their byte-order mark: Excel needs it to read UTF-8.
+[.dev/*.csv]
+charset = utf-8-bom

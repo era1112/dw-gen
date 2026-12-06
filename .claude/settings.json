@@ -1,0 +1,55 @@
+{
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "model": "sonnet",
+  "feedbackDrafts": "notify",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-opus-4-8": {
+      "effortLevel": "medium"
+    },
+    "claude-mythos-5-2": {
+      "effortLevel": "medimu"
+    }
+  },
+  "autoUpdatesChannel": "latest",
+  "theme": "light",
+  "switchModelsOnFlag": true,
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: not queryable here (gh visibility check failed) — treat as possibly public: scope commits/pushes to this repo as if public, and Out-of-Place Publication applies",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: None configured",
+      "**Default / protected branches**: Default branch is main; protected-branch/ruleset status not queryable here — treat as possibly unprotected but do not assume safe to force-push",
+      "**CI/CD deploy targets**: None configured",
+      "**Network posture**: None configured",
+      "**Host containment**: Dedicated isolated sandbox VM for Claude Code; no host filesystem mounts; ",
+      "**Source control**: The trusted repo (://github.com) and its remote(s) only — no additional orgs configured",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: None configured",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: this entire codebase is STRICTLY CONFIDENTIAL — proprietary, non-disclosure protected, access restricted to authorized personnel only, no automated scraping/TDM/model-training retention; the dev environment handles real-world PII consentually collected from developer-owned devices — treat exported data and any harvested-data files as sensitive data for authorized-personnel-only audiences",
+      "**Data retention / declassification**: None configured",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries 'prod' or 'production' as a whole word or name segment",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries 'prod' or 'production' as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: software development (Go/WSL cross-compile tooling for a web, terminal, and TUI tools, and embedded development using espidf",
+      "**Org-specific CLIs**: None configured"
+    ]
+  }
+}

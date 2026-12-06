@@ -1,0 +1,5 @@
+* text=auto eol=lf
+eff_large_wordlist.txt -text
+*.ps1 text eol=lf
+*.bin binary
+tests/stream.expected -text
